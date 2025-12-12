@@ -1,0 +1,9 @@
+{
+  "name": "SignSense",
+  "description": "High-fidelity Sign Language Recognition application using MediaPipe and React.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
